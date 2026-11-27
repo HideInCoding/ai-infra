@@ -1,0 +1,10 @@
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/flash-attn-no-softmax_v0_debug.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/flash-attn-no-softmax_v1_debug.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/flash-attn-no-softmax_v2_debug.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/softmax.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/online-softmax.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/online-softmax-mul-vec.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/flash-attn_v1_debug.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/flash-attn_v2_debug.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/edit_cache.dir
+/home/lili/codes/flash-attn-cpp/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,36 @@
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code] TRACED GRAPH
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]  ===== __compiled_fn_1_8d1b0f93_b53c_4e65_b351_ebc15ada42e3 =====
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]  /home/lili/codes/triton-lab/.venv/lib/python3.12/site-packages/torch/fx/_lazy_graph_module.py class GraphModule(torch.nn.Module):
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]     def forward(self, L_x_: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m", L_y_: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m"):
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         l_x_ = L_x_
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         l_y_ = L_y_
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:7 in foo, code: a = torch.sin(x)[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         a: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = torch.sin(l_x_);  [2ml_x_ = None[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:8 in foo, code: b = torch.cos(y)[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         b: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = torch.cos(l_y_);  [2ml_y_ = None[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:9 in foo, code: return a + b[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         add: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = a + b;  [2ma = b = None[0m
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         return (add,)
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code]         
+V0930 13:57:47.100000 16475 torch/_dynamo/output_graph.py:1667] [0/0] [__graph_code] 
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code] TRACED GRAPH
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]  ===== __compiled_fn_3_9f42fd96_658b_44d2_9238_d6b9942ae010 =====
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]  /home/lili/codes/triton-lab/.venv/lib/python3.12/site-packages/torch/fx/_lazy_graph_module.py class GraphModule(torch.nn.Module):
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]     def forward(self, L_x_: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m", L_y_: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m"):
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         l_x_ = L_x_
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         l_y_ = L_y_
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:18 in opt_foo2, code: a = torch.sin(x)[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         a: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = torch.sin(l_x_);  [2ml_x_ = None[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:19 in opt_foo2, code: b = torch.cos(y)[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         b: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = torch.cos(l_y_);  [2ml_y_ = None[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]          [2m# File: /home/lili/codes/triton-lab/misc/compile_test.py:20 in opt_foo2, code: return a + b[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         add: "[31mf32[0m[34m[3, 3][0m[2m[34m[3, 1][0m[2m[32mcpu[0m" = a + b;  [2ma = b = None[0m
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         return (add,)
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code]         
+V0930 13:57:48.482000 16475 torch/_dynamo/output_graph.py:1667] [1/0] [__graph_code] 

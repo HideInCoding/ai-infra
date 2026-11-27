@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/flash-attn-no-softmax_v0_debug.dir/objects1.rsp -o flash-attn-no-softmax_v0_debug @CMakeFiles/flash-attn-no-softmax_v0_debug.dir/linkLibs.rsp -L"/usr/local/cuda-12.6/targets/x86_64-linux/lib/stubs" -L"/usr/local/cuda-12.6/targets/x86_64-linux/lib"

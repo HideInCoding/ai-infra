@@ -1,0 +1,1 @@
+-isystem /home/lili/soft/libtorch/include -isystem /home/lili/soft/libtorch/include/torch/csrc/api/include -isystem "/usr/local/cuda-12.6/include"

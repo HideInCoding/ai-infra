@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/flash-attn_v2_debug.dir/objects1.rsp -o flash-attn_v2_debug @CMakeFiles/flash-attn_v2_debug.dir/linkLibs.rsp -L"/usr/local/cuda-12.6/targets/x86_64-linux/lib/stubs" -L"/usr/local/cuda-12.6/targets/x86_64-linux/lib"

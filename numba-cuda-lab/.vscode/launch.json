@@ -1,0 +1,34 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            // "env": {
+            //     "NUMBA_ENABLE_CUDASIM": "1", 
+            // }
+        },
+        {
+            "name": "Numba CUDA Debug",
+            "type": "cuda-gdb",
+            "request": "launch",
+            "program": "/home/lili/codes/numba-cuda-lab/.venv/bin/python",
+            "args": [
+                "${file}"
+            ],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "breakOnLaunch": false,
+            "setupCommands": [
+                {
+                    "description": "Enable pending breakpoints for JIT Python/Numba modules",
+                    "text": "set breakpoint pending on",
+                    "ignoreFailures": false
+                },
+            ]
+        }
+    ]
+}

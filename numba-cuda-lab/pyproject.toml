@@ -1,0 +1,18 @@
+[project]
+name = "numba-cuda-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numba",
+    "numba-cuda[cu12]", # 如果是老的gpu，把cu13改成cu12
+    "matplotlib",
+    "numpy>=2.0.0,<2.5",
+    "ipykernel",
+    "jupyterlab",
+    "pandas>=3.1.0",
+    "tqdm>=4.70.1",
+]
+
+ 

@@ -1,0 +1,1 @@
+/usr/bin/c++  -D_GLIBCXX_USE_CXX11_ABI=1 -g -O0 "CMakeFiles/online-softmax-mul-vec.dir/online-softmax-mul-vec.cpp.o" -o online-softmax-mul-vec 
